@@ -1,0 +1,13 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_gesture_event" id="|;uvI3`8H?sT@qCu$ied" x="-346" y="-47"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="controls_repeat_ext" id="08[IChGCIV!4Ew0!Q(6^"><value name="TIMES"><shadow type="math_whole_number" id="Wj^PsuVC3dp%P(%7DE5."><field name="NUM">10</field></shadow></value><statement name="DO"><block type="device_show_leds" id="Y6/ifPbcxh2w=jI(XImM"><field name="LEDS">`
+        # . # . # 
+        . # . # . 
+        # . # . # 
+        . # . # . 
+        # . # . #
+        `</field><next><block type="device_pause" id="Yhhp_}F;AqnDAu]M56sV"><value name="pause"><shadow type="timePicker" id="hnhh`c,VO%A}JD,f}cKy"><field name="ms">500</field></shadow></value><next><block type="device_show_leds" id="KIjO;yLGfA/RfS5-sb=%"><field name="LEDS">`
+        . # . # . 
+        # . # . # 
+        . # . # . 
+        # . # . # 
+        . # . # .
+        `</field><next><block type="device_pause" id="avFcV#-I:kL1JvgLGz9g"><value name="pause"><shadow type="timePicker" id="STp3qAIgxDblY(d(eR?h"><field name="ms">500</field></shadow></value></block></next></block></next></block></next></block></statement><next><block type="device_clear_display" id="8!c@tMBaJn:ceL,1!P,E"></block></next></block></statement></block><block type="device_button_event" id="ptz%Fi`X|:n?:q(g0I.l" x="0" y="0"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="music_playable_play" id="d@MUipafJn?u%L#KY(;:"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="soundExpression_builtinPlayableSoundEffect" id="6[z=D,5;*{jV4ZgKHnYk"><field name="soundExpression">soundExpression.twinkle</field></shadow></value></block></statement></block></xml>
